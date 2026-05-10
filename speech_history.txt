@@ -1,0 +1,24 @@
+[2026-04-09 15:48:38] <|zh|><|HAPPY|><|Speech|><|withitn|>hello,你好。
+[2026-04-09 15:48:39] <|zh|><|EMO_UNKNOWN|><|Speech|><|withitn|>。
+[2026-04-09 15:48:58] <|zh|><|HAPPY|><|Speech|><|withitn|>hello hello hello hello你好你好 hello。
+[2026-04-09 15:49:01] <|zh|><|NEUTRAL|><|Speech|><|withitn|>还记得明天汇报吗？
+[2026-04-09 15:49:08] <|zh|><|NEUTRAL|><|Speech|><|withitn|>嗯，系，我还没有联系，明天进行汇报。
+[2026-04-09 15:49:20] <|zh|><|NEUTRAL|><|Speech|><|withitn|>你这个分句有点不精确呀，是吧？
+[2026-04-09 15:49:25] <|zh|><|NEUTRAL|><|Speech|><|withitn|>因为他这一直在响，我也不知道啊。
+[2026-04-09 15:49:36] <|zh|><|EMO_UNKNOWN|><|Speech|><|withitn|>。
+[2026-04-09 15:49:40] <|zh|><|NEUTRAL|><|Speech|><|withitn|>你好，我有一个帽衫。
+[2026-04-09 15:49:41] <|zh|><|EMO_UNKNOWN|><|Speech|><|withitn|>哎。
+[2026-04-09 15:49:42] <|zh|><|EMO_UNKNOWN|><|Speech|><|withitn|>不吗。
+[2026-04-09 15:49:48] <|zh|><|NEUTRAL|><|Speech|><|withitn|>你好，我有一个帽衫。
+[2026-04-09 15:49:50] <|zh|><|EMO_UNKNOWN|><|Speech|><|withitn|>好。
+[2026-04-09 15:50:02] <|zh|><|EMO_UNKNOWN|><|Speech|><|withitn|>谢。
+[2026-04-09 15:50:06] <|zh|><|NEUTRAL|><|Speech|><|withitn|>电机可以达到想要的位置吗？
+[2026-04-09 15:50:11] <|zh|><|NEUTRAL|><|Speech|><|withitn|>你达到了吗？
+[2026-04-09 15:50:13] <|zh|><|NEUTRAL|><|Speech|><|withitn|>看来没有达到。
+[2026-04-09 15:50:15] <|zh|><|NEUTRAL|><|Speech|><|withitn|>好吧。
+[2026-04-09 15:50:17] <|zh|><|NEUTRAL|><|Speech|><|withitn|>没办法。
+[2026-04-09 15:50:19] <|zh|><|NEUTRAL|><|Speech|><|withitn|>你叫什么？
+办嗯
+你现在能听到我说话吗
+看来可以
+先
